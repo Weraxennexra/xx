@@ -29,58 +29,6 @@ button:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 <main id="hack">
   <div class="frame">
     <div class="skull" aria-hidden="true">☠</div>
-    <h1>BU SİTE HACKLENMİŞTİR</h1>
-    <div class="tag" aria-hidden="true">[ root@kncxi:~# ACCESS GRANTED<span>_</span> ]</div>
-  </div>
-  <p class="by">By Aimless Kncxi</p>
-  <p class="move" style="margin:90px 0 0;color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:clamp(1.4rem,5.5vw,2.6rem)">Ya Kan Kustururuz Yada Sustururuz</p>
-</main>
-<script>
-const c=document.getElementById('rain'),x=c.getContext('2d');
-const cmds=['$ whoami','$ ls -la /home','$ cd /var/log','$ pwd','$ uname -a','$ ping -c 4 127.0.0.1','$ ifconfig','C:\\> ipconfig /all','C:\\> dir /s','C:\\> tasklist','C:\\> systeminfo','$ netstat -an','$ ps aux','$ top','$ df -h','$ free -m','$ uptime','$ history','$ cat /etc/hostname','$ grep -r "error" logs/','$ tail -f syslog','$ chmod +x script.sh','$ ./script.sh','$ sudo apt update','$ git status','$ git log --oneline','$ npm install','$ python3 main.py','$ traceroute localhost','$ nslookup localhost','$ mkdir gizli','$ echo "S.a"','$ ls -lh','$ cd ~','$ date','$ cal','$ id','$ hostname','$ env','$ which python3','$ man ls','$ touch not.txt','$ cp a.txt b.txt','$ mv b.txt c.txt','$ cat notlar.txt','$ head -n 20 log.txt','$ wc -l log.txt','$ sort liste.txt','$ du -sh .','$ lsblk','$ lscpu','$ vmstat 1','$ ip a','$ ss -tuln','$ curl localhost','$ ssh-keygen','$ tar -czf yedek.tgz .','$ unzip arsiv.zip','$ git pull','$ git push','$ git branch','$ docker ps','$ pip list','$ node app.js','$ gcc main.c -o main','$ make build','$ clear','C:\\> ver','C:\\> tree','C:\\> hostname','C:\\> getmac','C:\\> arp -a','C:\\> route print','C:\\> cls','C:\\> color 0a'];
-const pick=()=>cmds[Math.floor(Math.random()*cmds.length)];
-let drops=[];
-function size(){c.width=innerWidth;c.height=innerHeight;drops=[];const n=Math.ceil(c.width/190);for(let i=0;i<n;i++)for(let k=0;k<Math.ceil(c.height/30);k++)drops.push({x:i*190+Math.random()*12,y:k*30+Math.random()*8,t:pick()});draw()}
-function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#2bff6a';x.font='13px monospace';drops.forEach(d=>x.fillText(d.t,d.x,d.y))}
-addEventListener('resize',size);size();
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{
-  drops.forEach(d=>{d.y+=45;if(d.y>c.height+20){d.y=-20;d.t=pick()}});draw();
-},40);
-</script>
-<style>
-.frame{max-width:100%;box-sizing:border-box;padding:18px 24px 22px;background:#000;border:2px solid var(--alarm);box-shadow:0 0 24px var(--alarm),inset 0 0 24px #ff2e4366;clip-path:none}
-.frame h1{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(1.9rem,7vw,4.5rem);line-height:1.2;color:#fff;text-shadow:0 0 12px var(--alarm);animation:j .9s steps(1) infinite}
-@keyframes j{0%,100%{transform:none;text-shadow:0 0 12px var(--alarm)}20%{transform:translate(-4px,1px);text-shadow:5px 0 var(--alarm),-5px 0 #29d9ff}30%{transform:translate(4px,-1<!doctype html>
-<html lang="tr">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<style>body{margin:0}</style>
-<title>Bu Site Hacklenmiştir</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<style>
-/* Layout: tek ekran, ortalanmış terminal. Bilerek tek tema (koyu). */
-:root{--bg:#050807;--fg:#b9ffcb;--hi:#2bff6a;--alarm:#ff2e43;--dim:#4f8a62;color-scheme:dark}
-html,body{height:100%}
-body{background:var(--bg);color:var(--fg);font-family:"Share Tech Mono",ui-monospace,monospace}
-#rain{position:fixed;inset:0;width:100%;height:100%;opacity:.25}
-main{position:relative;min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;text-align:center;padding-block:32px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1{margin:0;color:var(--alarm);font-size:clamp(2rem,8vw,5rem);line-height:1.05;text-wrap:balance;animation:g 1.6s steps(2) infinite}
-@keyframes g{0%,86%,100%{text-shadow:none;transform:none}88%{text-shadow:4px 0 var(--hi),-4px 0 #29d9ff;transform:translateX(-3px)}94%{text-shadow:-3px 0 var(--hi),3px 0 #29d9ff;transform:translateX(3px)}}
-.by{font-size:clamp(1.2rem,4.5vw,2rem);color:var(--hi);margin:0}
-.box{width:100%;max-width:560px;background:#000c;border:1px solid var(--dim);padding:16px;box-sizing:border-box;text-align:left;font-size:15px;line-height:1.7}
-#log{min-height:10.2em;overflow-wrap:anywhere}
-.bar{height:12px;border:1px solid var(--hi);margin-top:10px}
-#fill{height:100%;width:0;background:var(--hi)}
-#joke h1{color:var(--hi);animation:none}
-button{font:inherit;font-size:1rem;background:none;color:var(--fg);border:1px solid var(--fg);padding:10px 18px;cursor:pointer}
-button:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){h1{animation:none}}
-</style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@900&display=swap">
-<canvas id="rain" aria-hidden="true"></canvas>
-<main id="hack">
-  <div class="frame">
-    <div class="skull" aria-hidden="true">☠</div>
     <h1 data-text="BU SİTE HACKLENMİŞTİR">BU SİTE HACKLENMİŞTİR</h1>
     <div class="tag" aria-hidden="true">[ root@kncxi:~# ACCESS GRANTED<span>_</span> ]</div>
   </div>
@@ -131,20 +79,4 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;back
 .skull{text-shadow:0 0 12px var(--hi),0 0 36px var(--hi)}
 @media (prefers-reduced-motion:reduce){.frame h1::before,.frame h1::after{animation:none}}
 </style>
-</html>px);text-shadow:-5px 0 var(--alarm),5px 0 #29d9ff}40%{transform:none;text-shadow:0 0 24px var(--alarm)}70%{transform:skewX(-6deg);text-shadow:3px 0 var(--hi),-3px 0 var(--alarm)}80%{transform:none;text-shadow:0 0 12px var(--alarm)}}
-.frame{animation:p 1.4s ease-in-out infinite}
-@keyframes p{50%{box-shadow:0 0 48px var(--alarm),inset 0 0 36px #ff2e4388}}
-.sign{margin:6px 0 0;max-width:100%;box-sizing:border-box;padding:10px 20px;background:#000;border:2px solid var(--hi);font-family:"Orbitron",Impact,sans-serif;font-weight:900;font-size:clamp(1.2rem,5vw,2.4rem);color:var(--hi);animation:n 1.6s ease-in-out infinite}
-@keyframes n{0%,100%{box-shadow:0 0 8px var(--hi);text-shadow:0 0 6px var(--hi)}50%{box-shadow:0 0 28px var(--hi);text-shadow:0 0 20px var(--hi)}}
-@media (prefers-reduced-motion:reduce){.sign{animation:none}}
-.move{animation:m 1.2s ease-in-out infinite}
-@keyframes m{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@media (prefers-reduced-motion:reduce){.frame,.frame h1,.move{animation:none}}
-.skull{font-size:clamp(3rem,10vw,5.5rem);line-height:1.1;color:var(--hi);text-shadow:0 0 18px var(--hi)}
-.tag{margin-top:12px;color:var(--hi);overflow-wrap:anywhere}
-.tag span{animation:b 1s steps(1) infinite}
-@keyframes b{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.tag span{animation:none}}
-</style>
-
 </html>
